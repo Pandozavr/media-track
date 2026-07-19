@@ -1,5 +1,4 @@
 import type { FormOutputValues } from './validation.ts';
-import type { TPayloadMediaItem } from '../../api/types.ts';
 import { getPrettyText } from '../../shared/lib/utils/string.ts';
 
 export const POPUP_FIELD_NAME = {
@@ -16,12 +15,12 @@ export const getPreparedPayload = ({
     item_type,
     watch_status,
     ...rest
-}: FormOutputValues): TPayloadMediaItem => ({
+}: FormOutputValues) => ({
     item_status: item_status.value,
     item_type: item_type.value,
     watch_status: watch_status.value,
     ...rest,
 });
 
-export const getOption = (value?: string) =>
+export const getOption = <T extends string>(value?: T) =>
     value ? { value, label: getPrettyText(value) } : null;

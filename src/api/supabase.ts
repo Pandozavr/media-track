@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 import type { Database } from '../database.types.ts';
-import type { TPayloadMediaItem } from './types.ts';
+import type { TCreatePayload, TUpdatePayload } from './types.ts';
 
 const supabase = createClient<Database>(
     import.meta.env.VITE_SUPABASE_URL,
@@ -9,12 +9,12 @@ const supabase = createClient<Database>(
 
 const fetchData = async () => await supabase.from('watched_items').select('*');
 
-const createData = async (payload: TPayloadMediaItem) =>
+const createData = async (payload: TCreatePayload) =>
     await supabase.from('watched_items').insert(payload);
 
 const deleteData = async (id: number) => await supabase.from('watched_items').delete().eq('id', id);
 
-const updateData = async (id: number, payload: object) =>
+const updateData = async (id: number, payload: TUpdatePayload) =>
     await supabase.from('watched_items').update(payload).eq('id', id);
 
 const SupabaseApiService = {
