@@ -1,0 +1,32 @@
+{
+  "extends": [
+    "stylelint-config-standard-scss",
+    "stylelint-config-recess-order"
+  ],
+  "plugins": [
+    "stylelint-scss"
+  ],
+  "rules": {
+    "selector-pseudo-class-no-unknown": [
+      true,
+      {
+        "ignorePseudoClasses": ["global"]
+      }
+    ],
+
+    "selector-class-pattern": [
+      "^(Mui[A-Z][A-Za-z0-9]+|[a-zA-Z][a-zA-Z0-9_-]*)$",
+      {
+        "message": "Use CSS Modules naming or MUI classes"
+      }
+    ],
+
+    "no-descending-specificity": null,
+
+    "max-nesting-depth": null,
+
+    "selector-max-compound-selectors": null,
+
+    "scss/selector-no-redundant-nesting-selector": null
+  }
+}
