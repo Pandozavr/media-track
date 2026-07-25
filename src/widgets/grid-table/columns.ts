@@ -1,5 +1,5 @@
 import type { GridColDef } from '@mui/x-data-grid';
-import type { TMediaData } from '../../api/types.ts';
+import type { TMediaData } from '../../shared/types/media-types.ts';
 import { getRatingFormatter, getTextFormatter, renderActions } from './helpers.tsx';
 import styles from './styles.module.css';
 import type { TPopupType } from '../../shared/types/popup-types.ts';

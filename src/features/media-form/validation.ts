@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { POPUP_FIELD_NAME } from './helpers.ts';
 import { VALIDATION_HINT } from '../../shared/config/const/validation.ts';
-import { MEDIA_STATUS, MEDIA_TYPE, MEDIA_WATCH_STATUS } from '../../api/types.ts';
+import { MEDIA_STATUS, MEDIA_TYPE, MEDIA_WATCH_STATUS } from '../../shared/types/media-types.ts';
 
 const OPTION_VALIDATION = <T extends string>(values: T[]) =>
     z

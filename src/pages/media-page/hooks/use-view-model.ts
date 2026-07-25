@@ -1,6 +1,6 @@
 import { useModel } from './use-model.ts';
 import { type SyntheticEvent, useEffect, useState } from 'react';
-import { MEDIA_TYPE, type TMediaData, type TMediaType } from '../../../api/types.ts';
+import { MEDIA_TYPE, type TMediaData, type TMediaType } from '../../../shared/types/media-types.ts';
 import type { TPopupType } from '../../../shared/types/popup-types.ts';
 import { POPUP_TYPE } from '../../../shared/config/const/popup.ts';
 

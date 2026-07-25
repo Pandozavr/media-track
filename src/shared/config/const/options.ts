@@ -1,5 +1,5 @@
 import { getTypedValues } from '../../lib/utils/object.ts';
-import { MEDIA_STATUS, MEDIA_TYPE, MEDIA_WATCH_STATUS } from '../../../api/types.ts';
+import { MEDIA_STATUS, MEDIA_TYPE, MEDIA_WATCH_STATUS } from '../../types/media-types.ts';
 import { getPrettyText } from '../../lib/utils/string.ts';
 
 export const RELEASE_STATUS_OPTIONS = getTypedValues(MEDIA_STATUS).map((item) => ({

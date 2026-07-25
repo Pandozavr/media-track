@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
-import type { Database } from '../database.types.ts';
-import type { TCreatePayload, TUpdatePayload } from './types.ts';
+import type { Database } from '../../database.types.ts';
+import type { TCreatePayload, TUpdatePayload } from '../types/media-types.ts';
 
 const supabase = createClient<Database>(
     import.meta.env.VITE_SUPABASE_URL,

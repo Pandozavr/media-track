@@ -1,9 +1,14 @@
-import { CreateEditPopup } from '../create-edit-popup';
-import { DeletePopup } from '../delete-popup';
+import { MediaForm } from '../../features/media-form';
+import { DeleteMedia } from '../../features/delete-media';
 import type { TPopupType } from '../../shared/types/popup-types.ts';
 import type { FC } from 'react';
 import { POPUP_TYPE } from '../../shared/config/const/popup.ts';
-import type { TCreatePayload, TMediaData, TMediaType, TUpdatePayload } from '../../api/types.ts';
+import type {
+    TCreatePayload,
+    TMediaData,
+    TMediaType,
+    TUpdatePayload,
+} from '../../shared/types/media-types.ts';
 
 type TPopupManagerProps = {
     handleClose: VoidFunction;
@@ -33,7 +38,7 @@ export const PopupManager: FC<TPopupManagerProps> = (props) => {
 
     if (isCreateEditPopup) {
         return (
-            <CreateEditPopup
+            <MediaForm
                 isShowPopup={isCreateEditPopup}
                 createMediaData={createMediaData}
                 updateMediaData={updateMediaData}
@@ -51,7 +56,7 @@ export const PopupManager: FC<TPopupManagerProps> = (props) => {
         };
 
         return (
-            <DeletePopup
+            <DeleteMedia
                 isShowPopup={isDeletePopup}
                 handleClose={handleClose}
                 handleDelete={handleDelete}

@@ -1,4 +1,4 @@
-import type { TMediaData } from '../../api/types.ts';
+import type { TMediaData } from '../../shared/types/media-types.ts';
 import type { TDataByMediaType } from '../../shared/types/common-types.ts';
 
 export const getProps = (itemType: string) => ({

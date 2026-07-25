@@ -2,7 +2,7 @@ import { useViewModel } from './hooks/use-view-model.ts';
 import { Spinner } from '../../shared/ui/spinner';
 import { Box, Button, Tab, Tabs } from '@mui/material';
 import { getTypedValues } from '../../shared/lib/utils/object.ts';
-import { MEDIA_TYPE } from '../../api/types.ts';
+import { MEDIA_TYPE } from '../../shared/types/media-types.ts';
 import { getProps } from './helpers.ts';
 import { TabPanel } from '../../shared/ui/tab-panel';
 import { getPrettyText } from '../../shared/lib/utils/string.ts';

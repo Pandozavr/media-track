@@ -1,6 +1,6 @@
 import { getPrettyText } from '../../shared/lib/utils/string.ts';
 import type { GridRenderCellParams, GridTreeNodeWithRender } from '@mui/x-data-grid';
-import type { TMediaData } from '../../api/types.ts';
+import type { TMediaData } from '../../shared/types/media-types.ts';
 import { Button } from '@mui/material';
 import type { TPopupType } from '../../shared/types/popup-types.ts';
 import { POPUP_TYPE } from '../../shared/config/const/popup.ts';

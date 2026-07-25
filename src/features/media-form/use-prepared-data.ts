@@ -2,7 +2,12 @@ import { type FormInputValues, type FormOutputValues, formSchema } from './valid
 import type { UseFormProps } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { getOption, getPreparedPayload, POPUP_FIELD_NAME } from './helpers.ts';
-import type { TCreatePayload, TMediaData, TMediaType, TUpdatePayload } from '../../api/types.ts';
+import type {
+    TCreatePayload,
+    TMediaData,
+    TMediaType,
+    TUpdatePayload,
+} from '../../shared/types/media-types.ts';
 
 type TPreparedDataProps = {
     handleClose: VoidFunction;

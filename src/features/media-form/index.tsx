@@ -11,9 +11,14 @@ import {
     WATCH_STATUS_OPTIONS,
 } from '../../shared/config/const/options.ts';
 import { SubmitPanel } from '../../shared/ui/form/submit-panel';
-import type { TCreatePayload, TMediaData, TMediaType, TUpdatePayload } from '../../api/types.ts';
+import type {
+    TCreatePayload,
+    TMediaData,
+    TMediaType,
+    TUpdatePayload,
+} from '../../shared/types/media-types.ts';
 
-type TCreateEditPopup = {
+type TMediaFormProps = {
     isShowPopup: boolean;
     handleClose: VoidFunction;
     createMediaData: (payload: TCreatePayload) => Promise<void>;
@@ -22,7 +27,7 @@ type TCreateEditPopup = {
     activeTab: TMediaType;
 };
 
-export const CreateEditPopup: FC<TCreateEditPopup> = (props) => {
+export const MediaForm: FC<TMediaFormProps> = (props) => {
     const { isShowPopup, handleClose, createMediaData, updateMediaData, selectedRow, activeTab } =
         props;
     const { onSubmit, formOptions } = usePreparedData({

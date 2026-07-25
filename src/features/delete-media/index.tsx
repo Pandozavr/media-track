@@ -2,13 +2,13 @@ import { Dialog, DialogContent, Typography } from '@mui/material';
 import type { FC } from 'react';
 import { SubmitPanel } from '../../shared/ui/form/submit-panel';
 
-type TDeletePopupProps = {
+type TDeleteMediaProps = {
     isShowPopup: boolean;
     handleClose: VoidFunction;
     handleDelete: VoidFunction;
 };
 
-export const DeletePopup: FC<TDeletePopupProps> = ({ isShowPopup, handleClose, handleDelete }) => (
+export const DeleteMedia: FC<TDeleteMediaProps> = ({ isShowPopup, handleClose, handleDelete }) => (
     <Dialog open={isShowPopup} onClose={handleClose}>
         <DialogContent
             sx={{ padding: '16px', display: 'flex', flexDirection: 'column', gap: '12px' }}

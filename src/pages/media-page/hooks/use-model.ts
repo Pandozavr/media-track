@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import SupabaseApiService from '../../../api/supabase.ts';
+import SupabaseApiService from '../../../shared/api/supabase.ts';
 import type { TDataByMediaType } from '../../../shared/types/common-types.ts';
 import { groupDataByType, INITIAL_STATE } from '../helpers.ts';
-import type { TCreatePayload, TUpdatePayload } from '../../../api/types.ts';
+import type { TCreatePayload, TUpdatePayload } from '../../../shared/types/media-types.ts';
 
 export const useModel = () => {
     const [mediaData, setMediaData] = useState<TDataByMediaType>(INITIAL_STATE);

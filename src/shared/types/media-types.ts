@@ -1,4 +1,4 @@
-import type { Database } from '../database.types.ts';
+import type { Database } from '../../database.types.ts';
 
 export const MEDIA_STATUS = {
     ComingOut: 'COMING_OUT',

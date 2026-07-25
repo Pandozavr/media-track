@@ -2,7 +2,7 @@ import { Box } from '@mui/material';
 import { DataGrid } from '@mui/x-data-grid';
 import { getColumns } from './columns.ts';
 import type { FC } from 'react';
-import type { TMediaData } from '../../api/types.ts';
+import type { TMediaData } from '../../shared/types/media-types.ts';
 import type { TPopupType } from '../../shared/types/popup-types.ts';
 
 type TGridTableProps = {
