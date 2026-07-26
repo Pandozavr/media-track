@@ -11,7 +11,7 @@ type TGridTableProps = {
 };
 
 export const GridTable: FC<TGridTableProps> = ({ rows, handleAction }) => (
-    <Box sx={{ height: 400, width: '100%' }}>
+    <Box sx={{ height: '80vh', width: '100%' }}>
         <DataGrid
             rows={rows}
             columns={getColumns({ handleAction })}
